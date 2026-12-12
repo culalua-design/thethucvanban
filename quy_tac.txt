@@ -1,0 +1,19 @@
+PHIENBAN|2026.12.09
+GHICHU|Quy tắc ban đầu: NĐ 30/2020, QĐ 399 + HD 05 (Đảng), HD 29 (Đoàn), TT 68/2023 (Quân đội), VBHN 08/VBHN-BCA (Công an), QĐ 933 (Công đoàn), NĐ 250/2026 (hợp nhất).
+# ================================================================
+# TỆP QUY TẮC TheThucVanBan - nhà cung cấp sửa tệp này trên GitHub, khách tự tải về.
+# Mỗi lần sửa: TĂNG dòng PHIENBAN ở trên (VD 2026.12.20) VÀ sửa "quytac=" trong phien_ban.txt cho giống.
+# Mỗi dòng: LOẠI|nội dung. Dòng bắt đầu bằng # là ghi chú, add-in bỏ qua.
+#
+# THAMSO|khoá=giá trị        thông số mặc định (khách tự đặt thì giữ của khách)
+#   VD: THAMSO|LeTren_HC=2   THAMSO|LeTrai_DANG=3   THAMSO|CoChu_HC=14   THAMSO|GianDong_DANG=18
+#   Hồ sơ: HC, DANG, QD, CA, CD, DTN
+# TENLOAI|BẢN GIAO KẾT       thêm tên loại văn bản (IN HOA, đậm, căn giữa)
+# TOCHUC|hợp tác xã=Hợp tác xã   thêm loại tổ chức và cách viết hoa
+# NHAN|tổ chuyên môn         nhãn: sau "Tổ chuyên môn:" viết hoa tên riêng
+# KY|TỔ TRƯỞNG CHUYÊN MÔN    thêm chức danh ký
+# TENRIENG|Bác Hồ            danh từ riêng luôn viết đúng như vậy
+# LOI|sử lý=xử lý            lỗi chính tả: sai=đúng
+# NHANDIEN_QD|...  NHANDIEN_CA|...  NHANDIEN_CD|...   thêm tên cơ quan để tự nhận hồ sơ (dòng IN HOA đầu văn bản)
+# NHANDIEN_CN|BẢN ĐĂNG KÝ THI ĐUA   thêm tên loại văn bản cá nhân (không báo thiếu phần đầu, nơi nhận)
+# ================================================================

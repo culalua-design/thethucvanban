@@ -1,0 +1,6 @@
+addin=2.10.0
+quytac=2026.12.09
+tai=https://github.com/culalua-design/thethucvanban/releases/latest
+tep=https://github.com/culalua-design/thethucvanban/releases/download/v2.10.0/TheThucVanBan_Setup_2.10.0.exe
+sha256=
+ghichu=Bản 2.10.0: Soạn triển khai từ văn bản cấp trên; chuẩn hoá nhanh hơn nhiều lần, có thanh tiến trình; đề tự luận, hướng dẫn chấm, đáp án; căn bảng 2 kiểu; số trang từ trang bất kỳ giữ số cũ; mục lục đúng cấp; xuất PDF chọn thư mục; tự tải và cài bản mới; tuỳ chỉnh thẻ.
