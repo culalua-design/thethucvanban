@@ -2,5 +2,5 @@ addin=2.11.0
 quytac=2026.12.09
 tai=https://github.com/culalua-design/thethucvanban/releases/latest
 tep=https://github.com/culalua-design/thethucvanban/releases/download/v2.11.0/TheThucVanBan_Setup_2.11.0.exe
-sha256=1115f6b3f869620d37e3b42f39adc4b4d71382a370f1bcf8d6b865bd9dad288d
+sha256=
 ghichu=Bản 2.11.0: Số trang nhiều kiểu (Trang 1, 1/5, Trang 1/5, - 1 -, Trang số 1, số La Mã) ở 6 vị trí (trên/dưới, trái/giữa/phải), ẩn số trang đầu, chọn cỡ chữ; thêm khung đề TỰ LUẬN cho giáo viên (Ngữ văn: Đọc hiểu + Viết theo Công văn 3175; hoặc Câu 1, 2, 3... cho môn tự luận khác).
