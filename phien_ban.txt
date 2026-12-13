@@ -2,5 +2,6 @@ addin=2.12.0
 quytac=2026.12.09
 tai=https://github.com/culalua-design/thethucvanban/releases/latest
 tep=https://github.com/culalua-design/thethucvanban/releases/download/v2.12.0/TheThucVanBan_Setup_2.12.0.exe
-sha256=719c23b7a3b5c1607d73f5ded47b2cc5619574a78c2cb894f7fbf79e2b728031
+sha256=f1c99900091842c8452b1c5989df125c3894310662b1049fb010de5d20740750
+
 ghichu=Bản 2.12.0: Soát chính tả tự sửa lỗi mất dấu ngã do bảng mã/gõ nhầm (đă→đã, xă→xã, rơ ràng→rõ ràng) + mở rộng thư viện lỗi (1474 mục). Chuyển văn bản thành bảng theo cách Word: chọn dấu ngăn cột (Tab, ;, |, phẩy, nhiều cách, Nhãn: nội dung) + số cột, tự nhận bảng lệch cột/ô gộp, không còn từ chối.
