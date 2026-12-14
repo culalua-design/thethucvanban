@@ -2,5 +2,5 @@ addin=2.12.1
 quytac=2026.12.09
 tai=https://github.com/culalua-design/thethucvanban/releases/latest
 tep=https://raw.githubusercontent.com/culalua-design/thethucvanban/main/TheThucVanBan_Setup_2.12.1.exe
-sha256=
+sha256=d897f94b91cc7799e6beda86473b3e9e4bc69a9944e609638cfa8ff86e70998c
 ghichu=Bản 2.12.1: Sửa lỗi không tải được bản cập nhật. Sửa nút Sao chép mã máy. Soát chính tả tự sửa lỗi mất dấu ngã. Chuyển văn bản thành bảng theo cách Word. Hỗ trợ khóa bản quyền vĩnh viễn.
