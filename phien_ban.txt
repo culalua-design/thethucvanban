@@ -1,6 +1,6 @@
-addin=2.12.1
+addin=2.12.2
 quytac=2026.12.09
 tai=https://github.com/culalua-design/thethucvanban/releases/latest
-tep=https://raw.githubusercontent.com/culalua-design/thethucvanban/main/TheThucVanBan_Setup_2.12.1.exe
-sha256=d897f94b91cc7799e6beda86473b3e9e4bc69a9944e609638cfa8ff86e70998c
-ghichu=Bản 2.12.1: Sửa lỗi không tải được bản cập nhật. Sửa nút Sao chép mã máy. Soát chính tả tự sửa lỗi mất dấu ngã. Chuyển văn bản thành bảng theo cách Word. Hỗ trợ khóa bản quyền vĩnh viễn.
+tep=https://raw.githubusercontent.com/culalua-design/thethucvanban/main/TheThucVanBan_Setup_2.12.2.exe
+sha256=a83d8ff025fed6d0eb6191b600ac1e83a318fd69e709969aee7c240727e15cac
+ghichu=Bản 2.12.2: Sửa lỗi bản DLL không hiện thẻ ribbon trên máy khách (đọc ribbon dự phòng từ tệp khi tài nguyên nhúng bị làm rối). Sửa nút Sao chép mã máy. Hỗ trợ cấp khóa theo số ngày và khóa vĩnh viễn.
