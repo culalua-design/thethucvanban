@@ -1,6 +1,6 @@
-addin=2.12.10
+addin=2.12.11
 quytac=2026.12.09
 tai=https://github.com/culalua-design/thethucvanban/releases/latest
-tep=https://raw.githubusercontent.com/culalua-design/thethucvanban/main/TheThucVanBan_Setup_2.12.10.exe
+tep=https://raw.githubusercontent.com/culalua-design/thethucvanban/main/TheThucVanBan_Setup_2.12.11.exe
 sha256=
-ghichu=Bản 2.12.10: Sửa lỗi bản DLL không hiện thẻ ribbon trên máy khách (đọc ribbon dự phòng từ tệp khi tài nguyên nhúng bị làm rối). Sửa nút Sao chép mã máy. Hỗ trợ cấp khóa theo số ngày và khóa vĩnh viễn.
+ghichu=Bản 2.12.11: Sửa lỗi bản DLL không hiện thẻ ribbon trên máy khách (đọc ribbon dự phòng từ tệp khi tài nguyên nhúng bị làm rối). Sửa nút Sao chép mã máy. Hỗ trợ cấp khóa theo số ngày và khóa vĩnh viễn.
