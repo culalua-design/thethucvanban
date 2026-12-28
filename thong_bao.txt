@@ -1,0 +1,21 @@
+# ================================================================
+# TIN CHO CHUÔNG THÔNG BÁO - nhà cung cấp sửa tệp này trên GitHub, máy khách tự tải mỗi ngày một lần.
+# KHÔNG cần đóng gói lại add-in, KHÔNG cần sửa phien_ban.txt. Tệp này ai cũng xem được: không ghi thông tin khách hàng.
+#
+# Mỗi tin MỘT DÒNG, 9 phần cách nhau bằng dấu | :
+#   TIN|mã|loại|từ ngày|đến ngày|bản áp dụng|tiêu đề|nội dung|liên kết
+#
+#   mã          : chữ không dấu, số, gạch ngang; MỖI TIN MỘT MÃ RIÊNG. Đổi mã = khách được báo lại từ đầu.
+#   loại        : QUYDINH (quy định mới) | LOI (cảnh báo lỗi) | MEO (mẹo sử dụng) | TIN (tin của nhà cung cấp); khách tắt được MEO và TIN
+#   từ - đến    : ngày/tháng/năm, VD 31/01/2027. Để trống = không giới hạn. Ghi sai ngày thì tin KHÔNG hiện.
+#   bản áp dụng : để trống = mọi bản. VD: 2.13.0   hoặc  <=2.13.0   hoặc  >=2.13.0,<2.14.0
+#   tiêu đề     : dưới 70 chữ.   nội dung: \n = xuống dòng. Không dùng dấu | trong tiêu đề, nội dung.
+#   liên kết    : để trống, hoặc địa chỉ bắt đầu bằng https://
+#
+# Dòng bắt đầu bằng # là ghi chú, add-in bỏ qua. Bốn dòng mẫu dưới đây: bỏ dấu # ở đầu và sửa lại để dùng.
+#TIN|loi-hop-dong-2027|LOI||31/03/2027|2.13.0|Bản 2.13.0 có lỗi ở ...|Nên cập nhật lên bản mới.|
+#TIN|khuyen-mai-tet|TIN|10/01/2027|10/02/2027||Gia hạn dịp Tết|Nội dung ưu đãi...\nLiên hệ Zalo 0396440167.|
+#TIN|meo-so-trang|MEO||||Đánh số trang từ trang 2|Bấm Số trang > Từ trang 2.|
+#TIN|quy-dinh-moi|QUYDINH||31/12/2027||Tên quy định mới|Tóm tắt điểm mới.|https://...
+# ================================================================
+TIN|luat-cong-chung-2027|QUYDINH||30/06/2027||Luật Công chứng sửa đổi có hiệu lực từ 01/01/2027|Luật số 04/2026/QH16 sửa đổi, bổ sung một số điều của Luật Công chứng, có hiệu lực từ 01/01/2027.\nTheo Bộ Tư pháp, có 6 loại giao dịch không còn bắt buộc công chứng.|https://moj.gov.vn/portal/tin-tuc/infographic/tu-ngay-01012027-bo-bat-buoc-cong-chung-voi-6-loai-giao-dich-tfs10mf275.html
